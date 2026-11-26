@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b10">
+  <meta name="description" content="Speed Motors: conheça máquinas esportivas, potência e design.">
+  <title>Speed Motors | Performance sem limites</title>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topline"><span>PERFORMANCE • DESIGN • ADRENALINA</span><span>EST. 2026</span></div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Speed Motors, início"><span class="brand-mark">S</span><span>SPEED<span class="brand-light"> MOTORS</span></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu">☰</button>
+    <nav id="main-nav" aria-label="Navegação principal">
+      <a class="nav-link active" href="#inicio">Início</a>
+      <a class="nav-link" href="#carros">Garagem</a>
+      <a class="nav-link" href="#midia">Experiência</a>
+      <a class="nav-link" href="#contato">Contato</a>
+      <a class="nav-cta" href="#carros">Explore a garagem <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> A SUA PRÓXIMA PAIXÃO COMEÇA AQUI</p>
+        <h1>FEITA PARA<br><em>ACELERAR</em><span class="outline"> SEUS SENTIDOS.</span></h1>
+        <p class="hero-text">Máquinas extraordinárias. Engenharia de precisão. Uma experiência que não cabe em palavras.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#carros">Descubra os modelos <span>↗</span></a>
+          <a class="button button-ghost" href="#midia"><span class="play">▶</span> Viver a experiência</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>300<span>+</span></strong><small>KM/H DE EMOÇÃO</small></div>
+          <div><strong>V<span>8</span></strong><small>ENGENHARIA PURA</small></div>
+          <div><strong>01</strong><small>PAIXÃO: VELOCIDADE</small></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Silhueta ilustrativa de carro esportivo">
+        <div class="speed-lines"></div>
+        <div class="hero-label"><span>01 / 03</span><b>PURE PERFORMANCE</b></div>
+        <div class="car-silhouette"><div class="car-glow"></div><div class="car-body"></div><div class="wheel wheel-one"></div><div class="wheel wheel-two"></div></div>
+        <div class="vertical-text">DRIVE YOUR DREAM</div>
+      </div>
+      <div class="hero-bottom"><span>DESLIZE PARA EXPLORAR</span><span class="scroll-line"></span><span>01 — SPEED MOTORS</span></div>
+    </section>
+
+    <section class="garage section-pad" id="carros">
+      <div class="section-heading">
+        <div><p class="eyebrow">NOSSA SELEÇÃO</p><h2>UMA GARAGEM.<br><em>MIL EMOÇÕES.</em></h2></div>
+        <p>Escolha sua máquina. Cada curva, cada detalhe e cada cavalo de potência têm uma história.</p>
+      </div>
+      <div class="filter-tabs" role="tablist" aria-label="Filtrar veículos">
+        <button class="filter-tab active" role="tab" aria-selected="true" data-filter="todos">Todos <span>03</span></button>
+        <button class="filter-tab" role="tab" aria-selected="false" data-filter="italianos">Italianos</button>
+        <button class="filter-tab" role="tab" aria-selected="false" data-filter="classicos">Ícones</button>
+      </div>
+      <div class="car-grid">
+        <article class="car-card" data-category="italianos">
+          <div class="car-image ferrari"><span class="card-number">01</span><span class="car-tag">V8 • BITURBO</span><div class="illustration-car red-car"><i></i></div></div>
+          <div class="car-info"><div><p class="car-brand">FERRARI</p><h3>488 GTB</h3></div><span class="arrow-circle">↗</span></div>
+          <p class="car-desc">A força italiana em sua forma mais elegante.</p>
+          <button class="details-button" data-car="ferrari">Explorar modelo <span>+</span></button>
+        </article>
+        <article class="car-card" data-category="italianos">
+          <div class="car-image lambo"><span class="card-number">02</span><span class="car-tag">V10 • ATMOSFÉRICO</span><div class="illustration-car yellow-car"><i></i></div></div>
+          <div class="car-info"><div><p class="car-brand">LAMBORGHINI</p><h3>Huracán</h3></div><span class="arrow-circle">↗</span></div>
+          <p class="car-desc">Presença marcante. Instinto de pista.</p>
+          <button class="details-button" data-car="lambo">Explorar modelo <span>+</span></button>
+        </article>
+        <article class="car-card" data-category="classicos">
+          <div class="car-image porsche"><span class="card-number">03</span><span class="car-tag">FLAT-6 • PRECISÃO</span><div class="illustration-car silver-car"><i></i></div></div>
+          <div class="car-info"><div><p class="car-brand">PORSCHE</p><h3>911 Carrera</h3></div><span class="arrow-circle">↗</span></div>
+          <p class="car-desc">Um ícone que evolui sem perder sua essência.</p>
+          <button class="details-button" data-car="porsche">Explorar modelo <span>+</span></button>
+        </article>
+      </div>
+      <p class="disclaimer">* Imagens estilizadas para conceito visual. Especificações podem variar conforme versão e ano.</p>
+    </section>
+
+    <section class="experience section-pad" id="midia">
+      <div class="experience-copy"><p class="eyebrow">NÃO É SÓ SOBRE CHEGAR</p><h2>É SOBRE<br><em>O CAMINHO.</em></h2><p>O som do motor. A resposta imediata. A conexão entre você e a máquina. Dê o play e entre no universo Speed Motors.</p><a class="button button-primary" href="#contato">Quero saber mais <span>↗</span></a></div>
+      <div class="video-frame">
+        <video controls poster="video/foto.jpg" preload="none" aria-label="Vídeo de apresentação dos carros esportivos">
+          <track src="video/legendas.vtt" kind="subtitles" srclang="pt-BR" label="Português" default>
+          <source src="video/video.webm" type="video/webm">
+          <source src="video/video.mp4" type="video/mp4">
+          Seu navegador não suporta vídeo HTML5. Atualize-o para assistir.
+        </video>
+        <span class="video-caption">SPEED MOTORS / FILM 001</span>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contato">
+      <div class="contact-heading"><p class="eyebrow">VAMOS CONVERSAR</p><h2>O PRÓXIMO CAPÍTULO<br><em>É SEU.</em></h2><p>Conte qual máquina faz seu coração acelerar.</p></div>
+      <form id="contact-form">
+        <div class="form-row"><div class="field"><label for="nome">Nome completo *</label><input id="nome" name="nome" type="text" placeholder="Como podemos te chamar?" required minlength="2"></div><div class="field"><label for="email">E-mail *</label><input id="email" name="email" type="email" placeholder="voce@email.com" required></div></div>
+        <div class="form-row"><div class="field"><label for="telefone">Telefone</label><input id="telefone" name="telefone" type="tel" placeholder="(83) 99999-9999" pattern="[0-9() +.-]{10,20}"></div><div class="field"><label for="carro">Modelo de interesse *</label><select id="carro" name="carro" required><option value="">Selecione sua máquina</option><option>Ferrari 488 GTB</option><option>Lamborghini Huracán</option><option>Porsche 911 Carrera</option><option>Outro modelo</option></select></div></div>
+        <div class="field"><label for="mensagem">Sua mensagem</label><textarea id="mensagem" name="mensagem" rows="4" placeholder="Fale sobre o que você procura..."></textarea></div>
+        <label class="check-label"><input type="checkbox" id="consent" required> Concordo em ser contactado sobre minha solicitação. *</label>
+        <button class="button button-primary submit-button" type="submit">Enviar mensagem <span>↗</span></button>
+        <p class="form-note">Este formulário é demonstrativo e não envia dados para um servidor.</p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">S</span><span>SPEED<span class="brand-light"> MOTORS</span></span></a><p>Feita para quem sente a velocidade.</p><span class="copyright">© 2026 SPEED MOTORS • CONCEITO</span></footer>
+  <button class="back-top" id="back-top" aria-label="Voltar ao topo">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="car-modal" class="car-modal"><button class="modal-close" aria-label="Fechar detalhes">×</button><p class="eyebrow" id="modal-brand"></p><h2 id="modal-title"></h2><p id="modal-text"></p><div class="modal-specs" id="modal-specs"></div><a class="button button-primary modal-contact" href="#contato">Tenho interesse <span>↗</span></a></dialog>
+</body>
+</html>
